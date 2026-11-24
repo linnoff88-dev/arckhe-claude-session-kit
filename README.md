@@ -1,4 +1,4 @@
-﻿# claude-session-kit
+# claude-session-kit
 
 <div align="center">
   <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
@@ -8,11 +8,11 @@
 
 **ðŸ‡§ðŸ‡· [PortuguÃªs](README.md) Â· ðŸ‡ºðŸ‡¸ [English](README.en.md) Â· ðŸ‡ªðŸ‡¸ [EspaÃ±ol](README.es.md)**
 
-[![Claude Session Kit](guia/assets/banner.jpg)](https://inematds.github.io/claude-session-kit/guia/)
+[![Claude Session Kit](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/
 
 ## ðŸ“– Guia de uso
 
-Guia completo (landing + passo a passo): **https://inematds.github.io/claude-session-kit/guia/**
+Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/
 
 Kit pra manter sessÃµes do Claude Code enxutas: **statusline com cota real**
 (5 h, semanal geral e semanal por modelo) + **trÃªs skills de sessÃ£o** + **plano
@@ -60,7 +60,7 @@ que alimentam o `d:` da barra.
 
 ## Teoria por trÃ¡s
 
-O curso **Mestre em Contexto e Tokens** (https://inematds.github.io/cctop/) Ã© a
+O curso **Mestre em Contexto e Tokens** (https://linnoff88-dev.github.io/ Ã© a
 base deste kit: releitura de contexto, prompt caching, rotina de `/clear` e
 `/compact`, handoff estruturado e subagentes. O kit Ã© a versÃ£o ferramenta do curso.
 
@@ -73,7 +73,7 @@ Claude Code com login OAuth (claude.ai), `jq`, `curl`. O script lÃª o token de
 `~/.claude/.credentials.json` localmente; nada sai da mÃ¡quina alÃ©m da chamada
 ao endpoint oficial de uso.
 
-Projeto de pesquisa/educaÃ§Ã£o â€” INEMA.
+Projeto de pesquisa/educaÃ§Ã£o â€” ARCKHÉ.
 
 ---
 

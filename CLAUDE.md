@@ -1,12 +1,12 @@
-# CLAUDE.md — claude-session-kit
+﻿# CLAUDE.md â€” claude-session-kit
 
-Repo: `inematds/claude-session-kit`. Autor dos commits: `inematds <inematds@gmail.com>`.
+Repo: `linnoff88-dev/claude-session-kit`. Autor dos commits: `linnoff88-dev <linnoff88-dev@gmail.com>`.
 
-Conteúdo: statusline (script + prompt), skills de sessão (session-statusline,
-memory-audit, session-handoff), skills de apoio (maestro-roteador — origem em
-`~/projetos/maestro-roteador`; fable-mindset) e o plano de otimização. Base teórica:
-curso cctop (`~/projetos/cctop`, https://inematds.github.io/cctop/). As cópias "vivas" das
-skills ficam em `~/.claude/skills/`; ao alterar uma, atualizar aqui também.
+ConteÃºdo: statusline (script + prompt), skills de sessÃ£o (session-statusline,
+memory-audit, session-handoff), skills de apoio (maestro-roteador â€” origem em
+`~/projetos/maestro-roteador`; fable-mindset) e o plano de otimizaÃ§Ã£o. Base teÃ³rica:
+curso cctop (`~/projetos/cctop`, https://linnoff88-dev.github.io/ As cÃ³pias "vivas" das
+skills ficam em `~/.claude/skills/`; ao alterar uma, atualizar aqui tambÃ©m.
 
 ## Self-learning
 
@@ -14,4 +14,4 @@ When I correct you, or you catch yourself making a mistake: before continuing, a
 
 ## Lessons
 
-- A API de uso manda dois limites semanais (`weekly_all` e `weekly_scoped`); `.seven_day` é só o geral. Sempre ler `.limits[]`.
+- A API de uso manda dois limites semanais (`weekly_all` e `weekly_scoped`); `.seven_day` Ã© sÃ³ o geral. Sempre ler `.limits[]`.
