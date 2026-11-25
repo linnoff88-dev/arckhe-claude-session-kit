@@ -1,6 +1,6 @@
 ---
 name: session-handoff
-description: Use when the user wants to end a session and hand off context to a future agent. Triggers include "session handoff", "handoff", "wrap up", "wrap up session", "vou dar /clear", "encerrar sessão", "passar para outro agente", "resumo final antes de limpar", "summarize before clear". Produces a chat-only structured handoff so a fresh agent can continue without losing continuity.
+description: Use when the user wants to end a session and hand off context to a future agent. Triggers include "session handoff", "handoff", "wrap up", "wrap up session", "vou dar /clear", "encerrar sessêo", "passar para outro agente", "resumo final antes de limpar", "summarize before clear". Produces a chat-only structured handoff so a fresh agent can continue without losing continuity.
 ---
 
 # Session Handoff
@@ -11,13 +11,13 @@ This is a **context-handoff artifact**, not a status report. The audience is a f
 
 ## When to invoke
 
-User says any of: "session handoff", "handoff", "wrap up", "wrap up session", "vou dar /clear", "encerrar sessão", "passar para outro agente", "resumo final antes de limpar", "summarize before clear".
+User says any of: "session handoff", "handoff", "wrap up", "wrap up session", "vou dar /clear", "encerrar sessêo", "passar para outro agente", "resumo final antes de limpar", "summarize before clear".
 
 **On `/clear` intent:**
 - Clear intent ("vou dar /clear", "vou limpar agora") with active work → run handoff directly.
 - Vague intent ("talvez eu limpe", "acho que vou clear") → ask once: "rodar handoff antes?"
 
-Do NOT invoke for "organiza/otimiza a sessão" — those go to `session-statusline`. Do NOT invoke for "analise a memória" / "CLAUDE.md" — those go to `memory-audit`.
+Do NOT invoke for "organiza/otimiza a sessêo" — those go to `session-statusline`. Do NOT invoke for "analise a memória" / "CLAUDE.md" — those go to `memory-audit`.
 
 ## How to produce the summary
 
@@ -38,8 +38,8 @@ Do NOT invoke for "organiza/otimiza a sessão" — those go to `session-statusli
 
 Prefix uncertain items so the next agent knows what to verify:
 
-- `[confirmed]` — fato verificado nesta sessão
-- `[unverified]` — provável, mas não confirmado
+- `[confirmed]` — fato verificado nesta sessêo
+- `[unverified]` — provável, mas nêo confirmado
 - `[?]` — incerto, depende de checagem pelo próximo agente
 
 ## Output template — use exactly this structure, every time

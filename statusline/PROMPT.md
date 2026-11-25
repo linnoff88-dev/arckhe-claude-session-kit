@@ -1,12 +1,12 @@
 # Prompt — configurar a statusline do Claude Code
 
-Cole o texto abaixo numa sessão do Claude Code (qualquer projeto). Ele instala o
+Cole o texto abaixo numa sessêo do Claude Code (qualquer projeto). Ele instala o
 script `statusline-command.sh` deste repo e aponta o `settings.json` pra ele.
 
 ---
 
 ```
-Configura a statusline do Claude Code pra mim, do jeito abaixo. Não invente
+Configura a statusline do Claude Code pra mim, do jeito abaixo. Nêo invente
 outro formato — use exatamente o script que eu vou indicar.
 
 1. Copia o arquivo `statusline/statusline-command.sh` deste repo pra
@@ -14,9 +14,9 @@ outro formato — use exatamente o script que eu vou indicar.
 
 2. Em `~/.claude/settings.json`, garante que existe:
      "statusLine": { "type": "command", "command": "bash ~/.claude/statusline-command.sh" }
-   (mescla com o que já existe; não apaga outras chaves).
+   (mescla com o que já existe; nêo apaga outras chaves).
 
-3. Confirma que `jq` e `curl` estão instalados (o script depende dos dois).
+3. Confirma que `jq` e `curl` estêo instalados (o script depende dos dois).
 
 4. Testa rodando o script com o payload de exemplo:
      echo '{"cwd":"'$PWD'","model":{"display_name":"Fable 5.1"}}' | bash ~/.claude/statusline-command.sh
@@ -34,11 +34,11 @@ O que a linha mostra, nesta ordem:
 
 De onde vem a cota: GET https://api.anthropic.com/api/oauth/usage com o
 accessToken de ~/.claude/.credentials.json e header `anthropic-beta: oauth-2025-04-20`.
-Cache de 300 s em /tmp/cc_limits_<uid>.json (não martelar a API a cada tecla —
+Cache de 300 s em /tmp/cc_limits_<uid>.json (nêo martelar a API a cada tecla —
 com 4 sessões abertas e TTL de 60 s deu 429). O refetch roda em background pra
-não travar o render.
+nêo travar o render.
 
-Não mexa no formato, não adicione emoji, não troque cores. Se a API retornar
+Nêo mexa no formato, nêo adicione emoji, nêo troque cores. Se a API retornar
 campos novos, me avisa em vez de adivinhar.
 ```
 
@@ -48,10 +48,10 @@ campos novos, me avisa em vez de adivinhar.
 
 - O bloco `limits[]` da API (visto em 2026-09-14) traz `weekly_all` e
   `weekly_scoped`; `.seven_day.utilization` reflete só o `weekly_all`. Por isso o
-  script lê os dois. Detalhe em `statusline-command.sh`, seção "Limite semanal
+  script lê os dois. Detalhe em `statusline-command.sh`, seçêo "Limite semanal
   POR MODELO".
 - Payload cru que o Claude Code manda pra statusline fica em
   `/tmp/cc_statusline_input_<uid>.json` — útil pra descobrir campos novos
   (modelo, esforço).
-- Pra ver a linha se atualizar não precisa reiniciar: ela re-renderiza a cada
+- Pra ver a linha se atualizar nêo precisa reiniciar: ela re-renderiza a cada
   mensagem.

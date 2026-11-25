@@ -58,7 +58,7 @@
 "64250c13c318cffe": "Chain checkpoint â†’ memory-audit â†’ handoff in a single call.",
 "bd2244598ac43e1e": "Examples",
 "51543ac15c5718d8": "F: with \"!\"",
-"bb902796167e1a3d": "Quick snapshot: current focus, what was saved Ã— what might become a memory, next steps, and a recommendation (continue, compact, audit, handoff).",
+"bb902796167e1a3d": "Quick snapshot: current focus, what was saved ê— what might become a memory, next steps, and a recommendation (continue, compact, audit, handoff).",
 "ccec94e21626f405": "Triggers read from the bar",
 "ee9f32285733f65c": "Triggers read directly from the bar: context 40/60/80 %, 5-hour quota, per-model quota. Hygiene rules and what to measure to tell whether itâ€™s working.",
 "5442e2b64fa09764": "GitHub",
