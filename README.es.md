@@ -2,11 +2,11 @@
 
 **ê°Å¸â¡Â§ê°Å¸â¡Â· [PortuguêÂªs](README.md) êÂ· ê°Å¸â¡Âºê°Å¸â¡Â¸ [English](README.en.md) êÂ· ê°Å¸â¡Âªê°Å¸â¡Â¸ [EspaêÂ±ol](README.es.md)**
 
-[![Claude Session Kit](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/
+[![Claude Session Kit](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-claude-session-kit/
 
 ## ê°Å¸ââ GuêÂ­a de uso
 
-GuêÂ­a completa (landing + paso a paso): **https://linnoff88-dev.github.io/
+GuêÂ­a completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-claude-session-kit/
 
 Kit para mantener las sesiones de Claude Code optimizadas: **statusline con cuota real**
 (5 h, semanal general y semanal por modelo) + **tres skills de sesiêÂ³n** + **plan
@@ -54,7 +54,7 @@ que alimentan la `d:` de la barra.
 
 ## TeorêÂ­a detrêÂ¡s
 
-El curso **Mestre em Contexto e Tokens** (https://linnoff88-dev.github.io/ es la
+El curso **Mestre em Contexto e Tokens** (https://linnoff88-dev.github.io/arckhe-claude-session-kit/ es la
 base de este kit: relectura del contexto, prompt caching, rutina de `/clear` y
 `/compact`, handoff estructurado y subagentes. El kit es la versiêÂ³n en herramientas del curso.
 

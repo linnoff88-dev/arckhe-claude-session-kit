@@ -49,7 +49,7 @@ por semana responde "o problema êÂ© volume ou organizaêÂ§êÂ£o?" c
 
 ## Base teêÂ³rica
 
-Curso **Mestre em Contexto e Tokens**: https://linnoff88-dev.github.io/ ê¢â¬â trilhas T2 (rotina
+Curso **Mestre em Contexto e Tokens**: https://linnoff88-dev.github.io/arckhe-claude-session-kit/ ê¢â¬â trilhas T2 (rotina
 de `/clear` e `/compact`), T3 (handoff) e T4 (subagentes) sêÂ£o o que este plano operacionaliza.
 
 ## PendêÂªncias / ideias

@@ -5,7 +5,7 @@ Repo: `linnoff88-dev/claude-session-kit`. Autor dos commits: `linnoff88-dev <lin
 ConteêÂºdo: statusline (script + prompt), skills de sessêÂ£o (session-statusline,
 memory-audit, session-handoff), skills de apoio (maestro-roteador ê¢â¬â origem em
 `~/projetos/maestro-roteador`; fable-mindset) e o plano de otimizaêÂ§êÂ£o. Base teêÂ³rica:
-curso cctop (`~/projetos/cctop`, https://linnoff88-dev.github.io/ As cêÂ³pias "vivas" das
+curso cctop (`~/projetos/cctop`, https://linnoff88-dev.github.io/arckhe-claude-session-kit/ As cêÂ³pias "vivas" das
 skills ficam em `~/.claude/skills/`; ao alterar uma, atualizar aqui tambêÂ©m.
 
 ## Self-learning
