@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![Claude Session Kit](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-claude-session-kit/guia/)
+[![Claude Session Kit](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-claude-session-kit/guia/index.html)
 
 ## 📖 Guia de uso
 
