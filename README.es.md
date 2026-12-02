@@ -67,4 +67,4 @@ Claude Code con inicio de sesiêÂ³n OAuth (claude.ai), `jq`, `curl`. El scri
 `~/.claude/.credentials.json` localmente; nada sale de la mêÂ¡quina aparte de la llamada
 al endpoint oficial de uso.
 
-Proyecto de investigaciêÂ³n/educaciêÂ³n ê¢â¬â ARCKHê.
+Proyecto de investigaciêÂ³n/educaciêÂ³n ê¢â¬â ARCKHÉ.
