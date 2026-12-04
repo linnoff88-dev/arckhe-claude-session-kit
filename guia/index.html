@@ -2,23 +2,22 @@
 
 <html lang="pt-BR">
 <head>
-<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
-<title>Claude Session Kit ê¢â¬â statusline com cota real + skills de sessêÂ£o</title>
-<meta content="Kit pra manter sessêÂµes do Claude Code enxutas: statusline com cota de 5h, semanal e por modelo, skills de checkpoint, auditoria de memêÂ³ria e handoff, e o plano que liga tudo." name="description"/>
+<title>Claude Session Kit — statusline com cota real + skills de sessão</title>
+<meta content="Kit pra manter sessões do Claude Code enxutas: statusline com cota de 5h, semanal e por modelo, skills de checkpoint, auditoria de memória e handoff, e o plano que liga tudo." name="description"/>
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&amp;family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;600&amp;display=swap" rel="stylesheet"/>
 <style>
   :root{
-    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a;
-    --txt:#e8e6e0; --mut:#9a97a8; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; --pro:#cbd5e1;
+    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
+    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#E2A23B; --amb2:#f0c070; --sky:#38bdf8; --pro:#cbd5e1;
     color-scheme:dark;
   }
   body.light{
-    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93; --pro:#b45309;
+    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#b9791d; --amb2:#a16207; --sky:#0369a1; --pro:#b45309;
     color-scheme:light;
   }
   body.light .hero .glow{opacity:.5}
@@ -38,8 +37,8 @@
   nav .brand{display:flex;align-items:center;gap:8px;font-family:Sora;font-weight:800;letter-spacing:-.02em;color:var(--amb)}
   nav .brand .emoji{font-size:1.25rem}
   nav .sep{color:var(--mut);opacity:.45}
-  nav .ARCKHÉ{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
-  nav .ARCKHÉ:hover{filter:brightness(1.15)}
+  nav .inema{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
+  nav .inema:hover{filter:brightness(1.15)}
   nav .pro{color:var(--pro);font-weight:600;font-size:.88rem;font-family:Sora}
   nav .pro:hover{filter:brightness(1.15)}
   nav .clubpro{display:inline-flex;align-items:center;gap:6px}
@@ -47,7 +46,7 @@
   nav .links a.sec{color:var(--mut)} nav .links a.sec:hover{color:var(--txt)}
   .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
   .tgl:hover{border-color:var(--amb)}
-  .btn{display:inline-block;background:var(--amb);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+  .btn{display:inline-block;background:var(--amb);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
   .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
   @media(max-width:760px){nav .links a.sec{display:none}}
   .hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
@@ -76,7 +75,7 @@
   pre{background:#0a0a0e;border:1px solid var(--line);border-radius:12px;padding:16px 18px;overflow:auto;font-size:.86rem;line-height:1.6;color:#d6d6e0}
   pre .c{color:#6f6f7c} pre .k{color:var(--amb2)} pre .s{color:#9ece6a}
   .step{display:grid;grid-template-columns:46px 1fr;gap:16px;margin-bottom:26px}
-  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#0a0a14;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
+  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#1a1206;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
   .step h3{font-size:1.12rem;margin-bottom:.3em}
   .step p{color:var(--mut);margin:.2em 0 .7em}
   .ex{display:grid;grid-template-columns:1fr 1fr;gap:18px}
@@ -92,168 +91,178 @@
   footer{padding:46px 0;text-align:center;color:var(--mut);font-size:.9rem}
   .pill{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:.3em .8em;font-size:.78rem;color:var(--mut);margin:0 4px}
 </style>
-<link href="https://linnoff88-dev.github.io/arckhe-claude-session-kit/" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-claude-session-kit/" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-claude-session-kit/" hreflang="es" rel="alternate"/>  <meta name="viewport" content="width=device-width, initial-scale=1">
-</head>
-<body><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="./" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#0a0a14;background:#6C67BD">PT</a><a href="en/" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">EN</a><a href="es/" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">ES</a></div>
+<link href="https://inematds.github.io/claude-session-kit/guia/" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/claude-session-kit/guia/en/" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/claude-session-kit/guia/es/" hreflang="es" rel="alternate"/></head>
+<body><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="./" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">PT</a><a href="en/" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="es/" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
 <nav><div class="wrap">
-<a class="brand" href="#top"><span class="emoji">ê°Å¸Â§Â­</span> Claude Session Kit</a>
+<a class="brand" href="#top"><span class="emoji">🧭</span> Claude Session Kit</a>
 <span class="sep">|</span>
 <span class="clubpro">
-<a class="ARCKHÉ" href="https://linnoff88-dev.github.io/arckhe-ai/" rel="noopener" target="_blank">ARCKHÉ AI</a>
+<a class="inema" href="https://linnoff88-dev.github.io/arckhe-claude-session-kit" rel="noopener" target="_blank">ARCKHÉ AI.CLUB</a>
 <span class="sep">-</span>
-<a class="pro" href="https://linnoff88-dev.github.io/arckhe-ai/" rel="noopener" target="_blank">PRO</a>
+<a class="pro" href="https://linnoff88-dev.github.io/arckhe-claude-session-kit" rel="noopener" target="_blank">PRO</a>
 </span>
 <div class="links">
-<a class="sec" href="#oque">O que êÂ©</a>
+<a class="sec" href="#oque">O que é</a>
 <a class="sec" href="#fluxo">Como funciona</a>
 <a class="sec" href="#guia">Guia de uso</a>
 <a class="sec" href="#exemplos">Exemplos</a>
 <a class="sec" href="#roadmap">Roadmap</a>
-<button aria-label="Alternar tema" class="tgl" id="themeToggle" title="Alternar tema">ê°Å¸Åâ¢</button>
-<a class="btn" href="https://github.com/linnoff88-dev/arckhe-claude-session-kit" rel="noopener" target="_blank">GitHub</a>
+<button aria-label="Alternar tema" class="tgl" id="themeToggle" title="Alternar tema">🌙</button>
+<a class="btn" href="https://github.com/inematds/claude-session-kit" rel="noopener" target="_blank">GitHub</a>
 </div>
 </div></nav>
 <header class="hero" id="top">
 <div class="glow"></div>
 <div class="wrap">
 <div>
-<span class="chip">Claude Code êÂ· sessêÂµes enxutas</span>
+<span class="chip">Claude Code · sessões enxutas</span>
 <h1>Veja a <span class="amb">cota real</span> e nunca perca o fio no <code>/clear</code></h1>
-<p class="lead">Statusline que mostra contexto, cota de 5 h, semanal geral e semanal por modelo. TrêÂªs skills que fecham o ciclo: checkpoint, auditoria de memêÂ³ria e handoff.</p>
+<p class="lead">Statusline que mostra contexto, cota de 5 h, semanal geral e semanal por modelo. Três skills que fecham o ciclo: checkpoint, auditoria de memória e handoff.</p>
 <div class="cta">
-<a class="btn" href="#guia">ComeêÂ§ar o guia</a>
-<a class="btn ghost" href="https://github.com/linnoff88-dev/arckhe-claude-session-kit" rel="noopener" target="_blank">Ver no GitHub</a>
+<a class="btn" href="#guia">Começar o guia</a>
+<a class="btn ghost" href="https://github.com/inematds/claude-session-kit" rel="noopener" target="_blank">Ver no GitHub</a>
 </div>
 </div>
-<figure><img alt="Banner do Claude Session Kit" src="../capa/capa.png"/></figure>
+<figure><img alt="Banner do Claude Session Kit" src="assets/banner.jpg"/></figure>
 </div>
 </header>
 <section id="oque"><div class="wrap">
-<span class="chip">O que êÂ©</span>
-<h2>TrêÂªs peêÂ§as que se conversam</h2>
-<p class="sub">O modelo nêÂ£o enxerga a prêÂ³pria cota. A barra enxerga. As skills usam o que a barra mostra pra decidir quando compactar, auditar ou entregar a sessêÂ£o pro prêÂ³ximo agente.</p>
+<span class="chip">O que é</span>
+<h2>Três peças que se conversam</h2>
+<p class="sub">O modelo não enxerga a própria cota. A barra enxerga. As skills usam o que a barra mostra pra decidir quando compactar, auditar ou entregar a sessão pro próximo agente.</p>
 <div class="grid g3">
-<div class="card"><h3>ê°Å¸âÅ  Statusline com cota real</h3><p>LêÂª o endpoint oficial de uso e mostra <code>ctx</code>, <code>5h</code>, <code>w</code> (semanal geral) e <code>F</code> (semanal do modelo em uso, com <code>!</code> em alerta). Cache de 300 s pra nêÂ£o martelar a API.</p></div>
-<div class="card"><h3>ê°Å¸Â§Â© Skills de sessêÂ£o</h3><p><code>session-statusline</code> (checkpoint), <code>memory-audit</code> (o que manter, comprimir, apagar) e <code>session-handoff</code> (resumo pro prêÂ³ximo agente). De apoio: <code>maestro-roteador</code> (modelo e esforêÂ§o) e <code>fable-mindset</code> (playbook a partir dos logs).</p></div>
-<div class="card"><h3>ê°Å¸âÂºê¯Â¸Â Plano de otimizaêÂ§êÂ£o</h3><p>Gatilhos lidos direto da barra: ctx 40/60/80 %, cota de 5 h, cota por modelo. Regras de higiene e o que medir pra saber se estêÂ¡ funcionando.</p></div>
+<div class="card"><h3>📊 Statusline com cota real</h3><p>Lê o endpoint oficial de uso e mostra <code>ctx</code>, <code>5h</code>, <code>w</code> (semanal geral) e <code>F</code> (semanal do modelo em uso, com <code>!</code> em alerta). Cache de 300 s pra não martelar a API.</p></div>
+<div class="card"><h3>🧩 Skills de sessão</h3><p><code>session-statusline</code> (checkpoint), <code>memory-audit</code> (o que manter, comprimir, apagar) e <code>session-handoff</code> (resumo pro próximo agente). De apoio: <code>maestro-roteador</code> (modelo e esforço) e <code>fable-mindset</code> (playbook a partir dos logs).</p></div>
+<div class="card"><h3>🗺️ Plano de otimização</h3><p>Gatilhos lidos direto da barra: ctx 40/60/80 %, cota de 5 h, cota por modelo. Regras de higiene e o que medir pra saber se está funcionando.</p></div>
 </div>
 </div></section>
 <section id="fluxo"><div class="wrap">
 <span class="chip">Como funciona</span>
-<h2>O ciclo de uma sessêÂ£o</h2>
-<p class="sub">A barra sobe, vocêÂª faz um checkpoint. Ficou ruidoso, audita e compacta. Vai limpar, entrega o handoff e cola na sessêÂ£o nova.</p>
+<h2>O ciclo de uma sessão</h2>
+<p class="sub">A barra sobe, você faz um checkpoint. Ficou ruidoso, audita e compacta. Vai limpar, entrega o handoff e cola na sessão nova.</p>
 <div class="flow">
-<span>trabalhar</span><span class="arr">ê¢â â</span>
-<span>ctx sobe</span><span class="arr">ê¢â â</span>
-<span>checkpoint</span><span class="arr">ê¢â â</span>
-<span>memory-audit</span><span class="arr">ê¢â â</span>
-<span>/compact</span><span class="arr">ê¢â â</span>
-<span>handoff</span><span class="arr">ê¢â â</span>
+<span>trabalhar</span><span class="arr">→</span>
+<span>ctx sobe</span><span class="arr">→</span>
+<span>checkpoint</span><span class="arr">→</span>
+<span>memory-audit</span><span class="arr">→</span>
+<span>/compact</span><span class="arr">→</span>
+<span>handoff</span><span class="arr">→</span>
 <span>/clear</span>
 </div>
 <div class="grid g3" style="margin-top:28px">
-<div class="card"><div class="num">1</div><h3>Checkpoint</h3><p>Foto rêÂ¡pida: foco atual, o que ficou guardado êâ candidato a memêÂ³ria, prêÂ³ximos passos e uma recomendaêÂ§êÂ£o (continuar, compactar, auditar, handoff).</p></div>
-<div class="card"><div class="num">2</div><h3>Auditoria de memêÂ³ria</h3><p>InventêÂ¡rio do contexto e do CLAUDE.md. Classifica cada item em manter, comprimir, mover ou apagar. SêÂ³ grava se vocêÂª pedir.</p></div>
-<div class="card"><div class="num">3</div><h3>Handoff</h3><p>Resumo estruturado com caminhos absolutos, processos em background, comandos de verificaêÂ§êÂ£o e um "pegue daqui". Sem retrospectiva.</p></div>
+<div class="card"><div class="num">1</div><h3>Checkpoint</h3><p>Foto rápida: foco atual, o que ficou guardado × candidato a memória, próximos passos e uma recomendação (continuar, compactar, auditar, handoff).</p></div>
+<div class="card"><div class="num">2</div><h3>Auditoria de memória</h3><p>Inventário do contexto e do CLAUDE.md. Classifica cada item em manter, comprimir, mover ou apagar. Só grava se você pedir.</p></div>
+<div class="card"><div class="num">3</div><h3>Handoff</h3><p>Resumo estruturado com caminhos absolutos, processos em background, comandos de verificação e um "pegue daqui". Sem retrospectiva.</p></div>
 </div>
 </div></section>
 <section id="pre"><div class="wrap">
-<span class="chip">PrêÂ©-requisitos</span>
-<h2>O que precisa estar na mêÂ¡quina</h2>
-<p class="sub">Tudo local. O script lêÂª o token OAuth do prêÂ³prio Claude Code e sêÂ³ fala com o endpoint oficial de uso.</p>
+<span class="chip">Pré-requisitos</span>
+<h2>O que precisa estar na máquina</h2>
+<p class="sub">Tudo local. O script lê o token OAuth do próprio Claude Code e só fala com o endpoint oficial de uso.</p>
 <div class="grid g3">
-<div class="card"><h3>Claude Code logado</h3><p>Login via claude.ai (OAuth). O token fica em <code>~/.claude/.credentials.json</code>.</p><pre><span class="k">claude</span> <span class="c"># e /login se ainda nêÂ£o estiver</span></pre></div>
+<div class="card"><h3>Claude Code logado</h3><p>Login via claude.ai (OAuth). O token fica em <code>~/.claude/.credentials.json</code>.</p><pre><span class="k">claude</span> <span class="c"># e /login se ainda não estiver</span></pre></div>
 <div class="card"><h3>jq + curl</h3><p>O script depende dos dois pra ler o payload e chamar a API.</p><pre><span class="k">sudo apt install</span> jq curl</pre></div>
-<div class="card"><h3>O repo</h3><p>Clone e cole os prompts, ou copie os arquivos na mêÂ£o.</p><pre><span class="k">git clone</span> <span class="s">https://github.com/linnoff88-dev/arckhe-claude-session-kit.git</span></pre></div>
+<div class="card"><h3>O repo</h3><p>Clone e cole os prompts, ou copie os arquivos na mão.</p><pre><span class="k">git clone</span> <span class="s">https://github.com/inematds/claude-session-kit.git</span></pre></div>
 </div>
 </div></section>
 <section id="guia"><div class="wrap">
-<span class="chip">Guia de uso êÂ· passo a passo</span>
-<h2>Do clone êÂ  barra funcionando</h2>
-<p class="sub">Cada passo tem o comando real. Se preferir, os prompts do repo fazem isso por vocêÂª dentro de uma sessêÂ£o do Claude Code.</p>
+<span class="chip">Guia de uso · passo a passo</span>
+<h2>Do clone à barra funcionando</h2>
+<p class="sub">Cada passo tem o comando real. Se preferir, os prompts do repo fazem isso por você dentro de uma sessão do Claude Code.</p>
 <div class="step"><div class="b">1</div><div>
 <h3>Instale o script da statusline</h3>
-<p>Copie o script pra pasta do Claude Code e dêÂª permissêÂ£o de execuêÂ§êÂ£o.</p>
+<p>Copie o script pra pasta do Claude Code e dê permissão de execução.</p>
 <pre><span class="k">cp</span> statusline/statusline-command.sh ~/.claude/statusline-command.sh
 <span class="k">chmod +x</span> ~/.claude/statusline-command.sh</pre>
 </div></div>
 <div class="step"><div class="b">2</div><div>
 <h3>Aponte o settings.json pro script</h3>
-<p>Mescle o bloco abaixo no seu <code>~/.claude/settings.json</code> (nêÂ£o apague as outras chaves). Ou cole <code>statusline/PROMPT.md</code> numa sessêÂ£o e deixe o Claude fazer.</p>
+<p>Mescle o bloco abaixo no seu <code>~/.claude/settings.json</code> (não apague as outras chaves). Ou cole <code>statusline/PROMPT.md</code> numa sessão e deixe o Claude fazer.</p>
 <pre>{
   <span class="s">"statusLine"</span>: { <span class="s">"type"</span>: <span class="s">"command"</span>, <span class="s">"command"</span>: <span class="s">"bash ~/.claude/statusline-command.sh"</span> }
 }</pre>
 </div></div>
 <div class="step"><div class="b">3</div><div>
-<h3>Teste a renderizaêÂ§êÂ£o</h3>
-<p>Rode o script com um payload mêÂ­nimo e confira a linha.</p>
+<h3>Teste a renderização</h3>
+<p>Rode o script com um payload mínimo e confira a linha.</p>
 <pre><span class="k">echo</span> <span class="s">'{"cwd":"'$PWD'","model":{"display_name":"Fable 5.1"}}'</span> | <span class="k">bash</span> ~/.claude/statusline-command.sh
-<span class="c"># user@host:~/proj Fable 5.1  ctx 41%  5h:2%ê¢â â19:10  w:69% F:80%!ê¢â â14/09 21:00  d:40.9M</span></pre>
+<span class="c"># user@host:~/proj → outro Fable 5.1  ctx 41%  5h:2%→19:10  w:69% F:80%!→14/09 21:00  d:40.9M  cc:voce cx:voce</span></pre>
 </div></div>
 <div class="step"><div class="b">4</div><div>
 <h3>Leia a barra</h3>
 <p>Cada campo tem um significado e um gatilho no plano.</p>
-<pre><span class="k">ctx 41%</span>          <span class="c"># % da janela de contexto usada nesta sessêÂ£o</span>
-<span class="k">5h:2%ê¢â â19:10</span>      <span class="c"># cota de 5 horas e a hora local do reset</span>
+<pre><span class="k">→ outro</span>          <span class="c"># a sessão abriu em ~/proj, mas o trabalho foi para outro projeto</span>
+<span class="k">ctx 41%</span>          <span class="c"># % da janela de contexto usada nesta sessão</span>
+<span class="k">5h:2%→19:10</span>      <span class="c"># cota de 5 horas e a hora local do reset</span>
 <span class="k">w:69%</span>            <span class="c"># cota semanal de todos os modelos (weekly_all)</span>
-<span class="k">F:80%!</span>           <span class="c"># cota semanal do modelo em uso (weekly_scoped) ê¢â¬â "!" = alerta</span>
-<span class="k">ê¢â â14/09 21:00</span>     <span class="c"># quando a semanal reseta</span>
-<span class="k">d:40.9M</span>          <span class="c"># tokens do dia, contados nos JSONL locais</span></pre>
+<span class="k">F:80%!</span>           <span class="c"># cota semanal do modelo em uso (weekly_scoped) — "!" = alerta</span>
+<span class="k">→14/09 21:00</span>     <span class="c"># quando a semanal reseta</span>
+<span class="k">d:40.9M</span>          <span class="c"># tokens do dia, contados nos JSONL locais</span>
+<span class="k">cc:voce cx:voce</span>  <span class="c"># conta do Claude desta sessão e conta do Codex (começo do e-mail)</span></pre>
 </div></div>
 <div class="step"><div class="b">5</div><div>
 <h3>Instale as skills</h3>
-<p>Copie as pastas pra <code>~/.claude/skills/</code>, ou cole <code>skills/PROMPT-instalar.md</code> numa sessêÂ£o.</p>
+<p>Copie as pastas pra <code>~/.claude/skills/</code>, ou cole <code>skills/PROMPT-instalar.md</code> numa sessão.</p>
 <pre><span class="k">cp -r</span> skills/session-statusline skills/memory-audit skills/session-handoff ~/.claude/skills/
-<span class="k">cp -r</span> skills/maestro-roteador skills/fable-mindset ~/.claude/skills/   <span class="c"># apoio: modelo/esforêÂ§o e playbook</span>
+<span class="k">cp -r</span> skills/maestro-roteador skills/fable-mindset ~/.claude/skills/   <span class="c"># apoio: modelo/esforço e playbook</span>
 <span class="k">ls</span> ~/.claude/skills | <span class="k">grep</span> -E <span class="s">'session|memory|maestro|fable'</span></pre>
 </div></div>
 <div class="step"><div class="b">6</div><div>
 <h3>Use o ciclo</h3>
-<p>Diga estas frases dentro da sessêÂ£o. Cada uma dispara a skill certa.</p>
-<pre><span class="k">checkpoint</span>            <span class="c"># ou "onde estamos" ê¢â â session-statusline</span>
-<span class="k">analise a memêÂ³ria</span>     <span class="c"># ou "memêÂ³ria inchada" ê¢â â memory-audit</span>
-<span class="k">handoff</span>               <span class="c"># ou "vou dar /clear" ê¢â â session-handoff, depois /clear e cole o resumo</span>
-<span class="k">qual modelo uso?</span>      <span class="c"># quando F: estêÂ¡ com "!" ê¢â â maestro-roteador</span>
-<span class="k">analisar minhas sessêÂµes</span> <span class="c"># playbook por modelo a partir dos JSONL ê¢â â fable-mindset</span></pre>
+<p>Diga estas frases dentro da sessão. Cada uma dispara a skill certa.</p>
+<pre><span class="k">checkpoint</span>            <span class="c"># ou "onde estamos" → session-statusline</span>
+<span class="k">analise a memória</span>     <span class="c"># ou "memória inchada" → memory-audit</span>
+<span class="k">handoff</span>               <span class="c"># ou "vou dar /clear" → session-handoff, depois /clear e cole o resumo</span>
+<span class="k">qual modelo uso?</span>      <span class="c"># quando F: está com "!" → maestro-roteador</span>
+<span class="k">analisar minhas sessões</span> <span class="c"># playbook por modelo a partir dos JSONL → fable-mindset</span></pre>
+</div></div>
+<div class="step"><div class="b">7</div><div>
+<h3>Painel das sessões (opcional)</h3>
+<p>Ligue o retrato na statusline e abra um painel no visual Jarvis com todas as sessões: contexto, modelo, custo, projeto ativo e a cota da conta. Roda só no seu computador (127.0.0.1), só lê e não precisa de nada além do Python 3.</p>
+<pre><span class="k">export</span> STATUSLINE_RETRATO=1          <span class="c"># no ~/.bashrc: a barra passa a gravar um retrato por sessão</span>
+<span class="k">python3</span> painel/painel.py            <span class="c"># abre em http://127.0.0.1:8781</span></pre>
+<p>Sem servidor, a página mostra dados de exemplo: <a href="../painel/">veja o painel em modo exemplo</a>.</p>
 </div></div>
 </div></section>
 <section id="exemplos"><div class="wrap">
 <span class="chip">Exemplos</span>
 <h2>Gatilhos lidos da barra</h2>
-<p class="sub">Do <code>PLANO-OTIMIZACAO.md</code>. A barra êÂ© o sensor; a tabela êÂ© a regra.</p>
+<p class="sub">Do <code>PLANO-OTIMIZACAO.md</code>. A barra é o sensor; a tabela é a regra.</p>
 <div class="grid g2">
-<div class="card"><h3>ctx 40ê¢â¬â60 %</h3><p><strong>checkpoint</strong>. Decide se compacta agora ou segue.</p></div>
-<div class="card"><h3>ctx &gt; 60 % ou saêÂ­da repetitiva</h3><p><strong>memory-audit</strong> ê¢â â aplicar o plano de enxugamento ê¢â â <code>/compact</code>.</p></div>
-<div class="card"><h3>ctx &gt; 80 %</h3><p><strong>handoff</strong> ê¢â â <code>/clear</code> ê¢â â colar o handoff na sessêÂ£o nova.</p></div>
+<div class="card"><h3>ctx 40–60 %</h3><p><strong>checkpoint</strong>. Decide se compacta agora ou segue.</p></div>
+<div class="card"><h3>ctx &gt; 60 % ou saída repetitiva</h3><p><strong>memory-audit</strong> → aplicar o plano de enxugamento → <code>/compact</code>.</p></div>
+<div class="card"><h3>ctx &gt; 80 %</h3><p><strong>handoff</strong> → <code>/clear</code> → colar o handoff na sessão nova.</p></div>
 <div class="card"><h3>F: com "!"</h3><p><code>maestro-roteador</code> decide o que vai pra modelo mais barato (<code>/model</code> ou subagente). O resto espera o reset indicado na barra.</p></div>
 </div>
-<p class="sub" style="margin-top:28px">A teoria por trêÂ¡s do kit êÂ© o curso <a href="https://linnoff88-dev.github.io/arckhe-claude-session-kit/" rel="noopener" target="_blank">Mestre em Contexto e Tokens</a>: releitura de contexto, prompt caching, rotina de <code>/clear</code> e <code>/compact</code>, handoff e subagentes. Plugins compatêÂ­veis com o ciclo (nêÂ£o incluêÂ­dos): context-mode, claude-mem, claudex.</p>
+<p class="sub" style="margin-top:28px">A teoria por trás do kit é o curso <a href="https://inematds.github.io/cctop/" rel="noopener" target="_blank">Mestre em Contexto e Tokens</a>: releitura de contexto, prompt caching, rotina de <code>/clear</code> e <code>/compact</code>, handoff e subagentes. Plugins compatíveis com o ciclo (não incluídos): context-mode, claude-mem, claudex.</p>
 </div></section>
 <section id="roadmap"><div class="wrap">
 <span class="chip">Roadmap</span>
 <h2>O que vem depois</h2>
-<p class="sub">PendêÂªncias anotadas no plano.</p>
-<div class="phase"><div class="tag">feito</div><div class="d"><strong>Cota por modelo na barra</strong><span>A API passou a mandar <code>weekly_scoped</code>; o script lêÂª <code>.limits[]</code> e mostra <code>F:</code> ao lado de <code>w:</code>.</span></div></div>
-<div class="phase"><div class="tag">prêÂ³ximo</div><div class="d"><strong>Hook PreCompact</strong><span>Rodar a session-statusline automaticamente antes de todo <code>/compact</code>.</span></div></div>
-<div class="phase"><div class="tag">prêÂ³ximo</div><div class="d"><strong>Cores no ctx</strong><span>Verde, êÂ¢mbar e vermelho nos cortes 40 / 60 / 80 %.</span></div></div>
-<div class="phase"><div class="tag">ideia</div><div class="d"><strong>Skill êÂºnica "session-audit"</strong><span>Encadear checkpoint ê¢â â memory-audit ê¢â â handoff numa chamada sêÂ³.</span></div></div>
+<p class="sub">Pendências anotadas no plano.</p>
+<div class="phase"><div class="tag">feito</div><div class="d"><strong>Cota por modelo na barra</strong><span>A API passou a mandar <code>weekly_scoped</code>; o script lê <code>.limits[]</code> e mostra <code>F:</code> ao lado de <code>w:</code>.</span></div></div>
+<div class="phase"><div class="tag">feito</div><div class="d"><strong>Cota por conta e projeto ativo</strong><span>Com <code>CLAUDE_CONFIG_DIR</code>, cada login tem seu próprio token e cache de cota. <code>→ X</code> mostra o projeto para onde o trabalho foi; <code>cc:</code>/<code>cx:</code> mostram as contas do Claude e do Codex (desligue com <code>STATUSLINE_CONTAS=0</code>).</span></div></div>
+<div class="phase"><div class="tag">feito</div><div class="d"><strong>Painel das sessões</strong><span><code>STATUSLINE_RETRATO=1</code> grava um retrato por sessão; <code>painel/painel.py</code> mostra todas num lugar, no visual Jarvis.</span></div></div>
+<div class="phase"><div class="tag">próximo</div><div class="d"><strong>Hook PreCompact</strong><span>Rodar a session-statusline automaticamente antes de todo <code>/compact</code>.</span></div></div>
+<div class="phase"><div class="tag">próximo</div><div class="d"><strong>Cores no ctx</strong><span>Verde, âmbar e vermelho nos cortes 40 / 60 / 80 %.</span></div></div>
+<div class="phase"><div class="tag">ideia</div><div class="d"><strong>Skill única "session-audit"</strong><span>Encadear checkpoint → memory-audit → handoff numa chamada só.</span></div></div>
 </div></section>
 <footer>
 <div class="wrap">
 <div class="pill">bash</div><div class="pill">jq</div><div class="pill">Claude Code skills</div>
-<p style="margin-top:18px">Claude Session Kit êÂ· projeto de pesquisa/educaêÂ§êÂ£o êÂ·
-      <a href="https://github.com/linnoff88-dev/arckhe-claude-session-kit">linnoff88-dev/claude-session-kit</a> êÂ·
-      <a href="https://linnoff88-dev.github.io/arckhe-ai/">ARCKHÉ AI</a></p>
+<p style="margin-top:18px">Claude Session Kit · projeto de pesquisa/educação ·
+      <a href="https://github.com/inematds/claude-session-kit">linnoff88-dev/claude-session-kit</a> ·
+      <a href="https://linnoff88-dev.github.io/arckhe-claude-session-kit">ARCKHÉ AI.CLUB</a></p>
 </div>
 </footer>
 <script>
   (function(){
     var KEY='claude-session-kit-theme';
     var b=document.body, t=document.getElementById('themeToggle');
-    if(localStorage.getItem(KEY)==='light'){ b.classList.add('light'); t.textContent='ê¢Ëâ¬ê¯Â¸Â'; }
+    if(localStorage.getItem(KEY)==='light'){ b.classList.add('light'); t.textContent='☀️'; }
     t.addEventListener('click',function(){
       var light=b.classList.toggle('light');
-      t.textContent=light?'ê¢Ëâ¬ê¯Â¸Â':'ê°Å¸Åâ¢';
+      t.textContent=light?'☀️':'🌙';
       localStorage.setItem(KEY, light?'light':'dark');
     });
   })();
